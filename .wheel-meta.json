@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1176,
+  "structure": "umbrella",
+  "slug": "electricianredcliffe-104",
+  "project": "electrical-services-redcliffe-common-mistakes-cfe416d8ba9e2cbbe",
+  "parent_t1_ref": "electricianredcliffe-151",
+  "node_role": "feeder",
+  "money_target": "electricianredcliffe.au",
+  "primary_kw": "electrical services redcliffe common mistakes",
+  "intended_url": "https://aumedia.neocities.org/electrical-services-redcliffe-common-mistakes-cfe416d8ba9e2cbbe/",
+  "tier": "T2",
+  "writeback_nonce": "204045f9d8605761",
+  "links": [
+    {
+      "target_url": "https://sitesau.github.io/electricianredcliffe-151/",
+      "anchor": "more on electrical services redcliffe",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
